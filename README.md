@@ -32,5 +32,6 @@ Integrate frontend forms and official dashboard with these endpoints for a compl
  
  ## To start backend server
  Run these Commands
-  1. cd "c:\Users\mohan\OneDrive\Desktop\AICTE (CCP)\New folder (2)"
+  1. cd "c:\Users\mohan\OneDrive\Desktop\AICTE (CCP)\New folder (2)";
+
   2. python -u app.py
